@@ -112,7 +112,7 @@ A student productivity platform focused on organizing learning and exploring AI-
 
 ## 🎓 Education
 
-- **Moringa School** — Software Engineering, expected graduation December 2026.
+- **Moringa School** — Full-Stack web development.
 - **Strathmore University** — Certificate in Full-Stack Web & App Development.
 
 ---
@@ -124,6 +124,8 @@ I'm interested in connecting with developers, collaborating on meaningful projec
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/timothy-koigi-0829b0419/)
 - 📧 Email: [timothykoigi@gmail.com](mailto:timothykoigi@gmail.com)
 - 🐙 GitHub: [@timothykoigi](https://github.com/timothykoigi)
+- 🌐 Portfolio: [timothy-portfolio.vercel.app](https://timothy-portfolio.vercel.app/)
+- ✍️ Hashnode: [Read my blog](https://hashnode.com/)
 
 ---
 
